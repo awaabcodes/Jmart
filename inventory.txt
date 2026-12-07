@@ -1,0 +1,8 @@
+Electronics|Laptop|1200.0|8
+Electronics|Headphones|80.0|25
+Electronics|Smartphone|650.0|15
+Clothing|T-Shirt|15.0|50
+Clothing|Jeans|40.0|30
+Clothing|Jacket|90.0|12
+Stationery|Notebook|3.0|100
+Stationery|Pen Pack|5.0|80
